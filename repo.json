@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-comic",
+  "kind": "comic",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-comic/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-comic/",
+  "status": "ready"
+}
